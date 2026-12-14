@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Курсы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Главная</a>
+    <a href="course.html">Курсы</a>
+    <a href="signup.html" class="blue-btn">Записаться</a>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="card active" data-price="1200">Английский- 1200/час<br>Свободно говорить на языке</div>
+      <div class="card" data-price="1100">Немецкий- 1100/час<br>Понимание языка</div>
+      <div class="card" data-price="1000">Испанский- 1000/час<br>Живое общение и поездки</div>
+      <div class="card" data-price="1150">Французский- 1150/час<br>Произношение, лексика и культура</div>
+    </div>
+
+    <div class="calc">
+      <div>
+        <button class="dur" data-min="30">30</button>
+        <button class="dur" data-min="45">45</button>
+        <button class="dur active" data-min="60">60</button>
+      </div>
+      <div>Кол-во занятий</div>
+      <div>
+        <button id="plus">+</button>
+        <span id="count">8</span>
+        <button id="minus">-</button>
+      </div>
+      <div>Итого: <b id="total">9600</b> ₽</div>
+    </div>
+  </main>
+
+  <footer>
+    <span>Ул. Лесная 12</span>
+    <span>Тел:7-(800)-123-12-12</span>
+    <span>Почта:elWorld@gmail.com</span>
+  </footer>
+
+  <script src="js/calc.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Записаться</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Главная</a>
+    <a href="course.html">Курсы</a>
+    <a href="signup.html" class="blue-btn">Записаться</a>
+  </header>
+
+  <main>
+    <form id="form">
+      <label class="row">ФИО: <input id="fio"></label>
+      <label class="row">Телефон: <input id="phone"></label>
+      <label class="row">Почта: <input id="email"></label>
+      <label class="row">Выбрать курс
+        <select id="course">
+          <option value="">↓Выберете курс</option>
+          <option>Английский</option>
+          <option>Немецкий</option>
+          <option>Испанский</option>
+          <option>Французский</option>
+        </select>
+      </label>
+
+      <label class="agree-box">
+        <input type="checkbox" id="agree">
+        <span>Согласие</span>
+      </label>
+
+      <button type="submit" class="blue-btn">Отправить</button>
+      <p id="msg"></p>
+    </form>
+  </main>
+
+  <footer>
+    <span>Ул. Лесная 12</span>
+    <span>Тел:7-(800)-123-12-12</span>
+    <span>Почта:elWorld@gmail.com</span>
+  </footer>
+
+  <script src="js/signup.js"></script>
+</body>
+</html>
